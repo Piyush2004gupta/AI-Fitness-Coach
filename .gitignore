@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+.env
+
+# Data and Indices
+data/faiss_index/
+data/*.index
+data/*.bin
+data/*.pkl
+*.log
+
+# Node (if used in frontend)
+node_modules/
+dist/
+build/
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/

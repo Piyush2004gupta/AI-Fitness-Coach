@@ -1,0 +1,10 @@
+pandas
+faiss-cpu
+sentence-transformers
+openai
+uvicorn
+requests
+fastapi
+python-dotenv
+numpy
+pydantic
